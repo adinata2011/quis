@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PENGETAHUAN UMUM KELUARGA ROPA</title>
+    <style>
+        .wrapper   {
+            line-height: 1.5;
+        }
+        ul {
+            margin: 0;
+            padding: 0;
+        }
+        li {
+            list-style-type: none;
+        }
+        .hasil {
+            display: none;
+            color: red;
+        }
+        .hasil:has(i) {
+            color: green;
+        }
+        .pilihan:checked ~ .hasil {
+            display: inline-block;
+        }
+        .kuis {
+            border: 1px solid #efefef;
+            padding: 1rem;
+            border-radius: 1rem;
+            margin: .5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Kuis pengetahuan UMUM
+            <div class="kuis">
+            <div class="pertanyaan">1.SIAPA BAPAK ROPA?</div>
+            <ul class="jawaban">
+                <li><input type="radio" class="pilihan" name="soal1">A.GUSTI <span class="hasil">salah</span></li>
+                <li><input type="radio" class="pilihan" name="soal1">B.AMBAR <span class="hasil">benar<i></i></span></li>
+                <li><input type="radio" class="pilihan" name="soal1">C.ERNI <span class="hasil">salah</span></li>
+                <li><input type="radio" class="pilihan" name="soal1">D.ROBI <span class="hasil">salah</span></li>
+            </ul>
+        </div>
+            <div class="kuis">
+            <div class="pertanyaan">2.SIAPA ABANG ROPA?</div>
+            <ul class="jawaban">
+                <li><input type="radio" class="pilihan" name="soal2">A.AMBAR <span class="hasil">salah</span></li>
+                <li><input type="radio" class="pilihan" name="soal2">B.GUSTI AND ROBI <span class="hasil">benar<i></i></span></li>
+                <li><input type="radio" class="pilihan" name="soal2">C.ERNI <span class="hasil">salah</span></li>
+                <li><input type="radio" class="pilihan" name="soal2">D.BPK FAZA <span class="hasil">salah</span></li>
+            </ul>
+        </div>
+            <div class="kuis">
+            <div class="pertanyaan">3.SIAPA Yang membuat kerusuhan di DISCORD?</div>
+            <ul class="jawaban">
+                <li><input type="radio" class="pilihan" name="soal3">A.Rayner <span class="hasil">salah</span></li>
+                <li><input type="radio" class="pilihan" name="soal3">B.kepa <span class="hasil">salah</span></li>
+                <li><input type="radio" class="pilihan" name="soal3">C.JALU<span class="hasil">benar<i></i></span></li>
+                <li><input type="radio" class="pilihan" name="soal3">D.GAPIN <span class="hasil">salah</span></li>
+            </ul>
+        </div>
+            <div class="kuis">
+            <div class="pertanyaan">4.kenapa gusti meninggal?</div>
+            <ul class="jawaban">
+                <li><input type="radio" class="pilihan" name="soal4">A.umur <span class="hasil">salah</span></li>
+                <li><input type="radio" class="pilihan" name="soal4">B.didorong <span class="hasil">salah</span></li>
+                <li><input type="radio" class="pilihan" name="soal4">C.mabok <span class="hasil">salah</span></li>
+                <li><input type="radio" class="pilihan" name="soal4">D.tenggelam <span class="hasil">benar<i></i></span></li>
+            </ul>
+        </div>
+        </div>
+    </div>
+</body>
+</html> 

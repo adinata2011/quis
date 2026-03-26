@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Jam Terbang MEMBER JOMOK</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; background-color: #f4f4f4; }
+        .quiz-container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #333; }
+        .question { font-weight: bold; margin-top: 20px; }
+        .options { margin-bottom: 10px; }
+        button { display: block; width: 100%; padding: 10px; background: #28a745; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; }
+        button:hover { background: #218838; }
+        #result { margin-top: 20px; font-weight: bold; text-align: center; font-size: 1.2em; color: #0056b3; }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>Kuis Jam Terbang MEMBER JOMOK</h1>
+    <form id="quizForm">
+        <div class="question">1.Siapa Nama Asli Mas Amba? (Poin: 10)</div>
+        <div class="options">
+            <input type="radio" name="A" value="0"> Holliwud<br>
+            <input type="radio" name="B" value="10"> Perrel Brown<br>
+            <input type="radio" name="C" value="0"> Brandon currington<br>
+        </div>
+
+        <div class="question">2. Dimana Ngawi Berasal? (Poin: 10)</div>
+        <div class="options">
+            <input type="radio" name="A" value="10"> Jawa Timur<br>
+            <input type="radio" name="B" value="0"> Jawa Tengah<br>
+            <input type="radio" name="C" value="0"> Jawa Barat<br>
+        </div>
+
+        <div class="question">3. Apa Nama Stm Yang Terkenal di Ngawi?... (Poin: 10)</div>
+        <div class="options">
+            <input type="radio" name="A" value="0"> Stm ngawi all star<br>
+            <input type="radio" name="B" value="0"> Suki liar 777<br>
+            <input type="radio" name="C" value="10"> STM KAPAL KARAM 705<br>
+        </div>
+
+        <div class="question">4. Apa Kepanjangan SUKI... (Poin: 10)</div>
+        <div class="options">
+            <input type="radio" name="A" value="0"> entahalah<br>
+            <input type="radio" name="B" value="0">  kamus besar jomok indonesia<br>
+            <input type="radio" name="C" value="10"> Shit Meme untuk kebutuhan iman<br>
+        </div>
+
+        <div class="question">5. Siapa Pelopor MEME jomok awal?(Poin: 10)</div>
+        <div class="options">
+            <input type="radio" name="A" value="0"> Reza arap<br>
+            <input type="radio" name="B" value="10">  ERPAN<br>
+            <input type="radio" name="C" value="0"> Reza auditore<br>
+        </div>
+
+          <div class="question">6. Siapa Nama Asli Yes king(Poin: 10)</div>
+        <div class="options">
+            <input type="radio" name="A" value="10"> Michael Willis Heard<br>
+            <input type="radio" name="B" value="0">  Perrel Brown<br>
+            <input type="radio" name="C" value="0"> Holliwud<br>
+        </div>
+
+        <br>
+        <button type="button" onclick="calculateScore()">Kirim Jawaban</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script>
+    function calculateScore() {
+        let totalScore = 0;
+        const form = document.getElementById('quizForm');
+        const formData = new FormData(form);
+
+        // Mengambil nilai dari setiap input yang dipilih
+        for (let value of formData.values()) {
+            totalScore += parseInt(value);
+        }
+
+        // Menampilkan hasil
+        const resultDiv = document.getElementById('result');
+        resultDiv.innerHTML = "Skor Total Anda: " + totalScore + " Poin";
+    }
+</script>
+
+</body>
+</html>
